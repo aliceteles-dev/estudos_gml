@@ -1,0 +1,48 @@
+F7 - diminui o tamanho das fontes em qualquer editor de texto do GameMaker
+F8 - aumenta o tamanho das fontes em qualquer editor de texto do GameMaker
+
+Documentação = um compilado de textos/documentos, que servem para ajudar o usuário a entender melhor
+o GameMaker e também as funções que estão sendo programadas.
+
+
+/// @description Programando (essa descrição aparece no Inspector)
+
+
+
+// barra barra é um comentário
+
+
+
+/*
+
+inicia um
+comentário de bloco,
+que pode ser
+fechado com
+asterisco + barra
+
+*/
+
+
+
+/*
+
+Nota: se na aba, antes do Create, houver um *, isso 
+significa que as alterações feitas não foram salvas. É possível
+salvá-las de duas formas: colocando o jogo para rodar em teste
+ou pressionando Ctrl + S 
+
+*/
+
+
+Ao escrever uma string, o @ serve para poder utilizar várias linhas. Enquanto o /n serve para saltar uma linha (início
+de parágrafo)
+
+Ao manter o cursor sobre um código e pressionar Ctrl + D, ele é duplicado.
+
+Dá para selecionar toda uma coluna ao segurar Alt.
+0
+0
+0
+0 
+Mude, com apenas uma teclada, todos os números da coluna acima.
